@@ -11,6 +11,13 @@
 
 ### LED circuit connection
 
+![Screenshot_20230121_105955](https://user-images.githubusercontent.com/119959870/213879406-e5d5abcb-8739-4978-aa0f-75870784f9c4.png)
+
+### Bluetooth circuit connection
+
+![Screenshot_20230121_110229](https://user-images.githubusercontent.com/119959870/213879479-af06c9a9-46e5-4574-9075-06f382e33187.png)
+
+
 
 
 
