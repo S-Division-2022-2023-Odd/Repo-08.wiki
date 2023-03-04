@@ -20,7 +20,8 @@ FRP materials are made of reinforced fibers embedded in a polymer resin matrix, 
 
 FRP C channels are also available in various sizes and can be easily cut, drilled, and assembled using standard tools and hardware. Additionally, FRP materials are non-conductive, which makes them an ideal choice for electrical applications.
 
-###ALTERNATIVE FOR L CLAMPS:
+### ALTERNATIVE FOR L CLAMPS:
+
 Wood is a renewable and biodegradable material, which means that it has lower embodied energy compared to metal or plastic. Additionally, wooden clamps can be easily sourced from sustainably managed forests and can be recycled or composted at the end of their life.
 
 Wooden corner clamps are available in various sizes and shapes and can be used for a range of applications, such as holding together two pieces of wood during glue-up. They work by applying pressure to the corners, ensuring a tight and secure joint.
